@@ -1,0 +1,4 @@
+*.exe
+*.o
+StudentGradingSystem
+student_report.txt
